@@ -432,12 +432,14 @@ h2::after {
 }
 
 /* =========================================
-   MOBILE — DESKTOP LAYOUT SCALED DOWN
-   No structural changes. No stacking. No redesign.
-   Only values reduced proportionally.
+   MOBILE — ONE CLEAN QUERY, DESKTOP STRUCTURE PRESERVED
+   All flex rows stay rows. All grids stay grids.
+   Only spacing and font sizes scale down.
 ========================================= */
 
 @media screen and (max-width: 768px) {
+
+  /* BASE */
 
   html, body {
     width: 100%;
@@ -445,26 +447,28 @@ h2::after {
     overflow-x: hidden;
   }
 
-  /* NAVBAR — same horizontal row, tighter padding/gaps */
+  /* NAVBAR — stays horizontal row, padding tightened */
 
   .navbar {
     padding: 14px 20px;
   }
 
   .logo {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .nav-links {
-    gap: 12px;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
   }
 
   .nav-links a {
-    font-size: 11px;
+    font-size: 12px;
     white-space: nowrap;
   }
 
-  /* HERO — full cinematic height, text scaled */
+  /* HERO — full viewport, text scaled */
 
   .hero {
     height: 100svh;
@@ -473,19 +477,19 @@ h2::after {
   .hero h1 {
     left: 24px;
     right: 24px;
-    bottom: 96px;
-    font-size: 42px;
+    bottom: 100px;
+    font-size: 44px;
     line-height: 1.15;
   }
 
   .hero p {
     left: 24px;
     right: 24px;
-    bottom: 60px;
-    font-size: 15px;
+    bottom: 62px;
+    font-size: 16px;
   }
 
-  /* SECTIONS — reduced padding only */
+  /* SECTIONS — scaled padding, no layout change */
 
   .about,
   .gallery,
@@ -493,23 +497,23 @@ h2::after {
   .work,
   .films,
   .contact {
-    padding: 70px 20px;
+    padding: 80px 24px;
     box-sizing: border-box;
   }
 
   /* HEADINGS */
 
   h2 {
-    font-size: 36px;
-    margin-bottom: 36px;
+    font-size: 38px;
+    margin-bottom: 40px;
   }
 
-  /* ABOUT — column only because 350px image + text
-     cannot physically coexist on a 390px screen */
+  /* ABOUT — only this becomes column: 350px image + text
+     side by side is physically impossible on a 390px screen */
 
   .about-wrapper {
     flex-direction: column;
-    gap: 36px;
+    gap: 40px;
     align-items: flex-start;
   }
 
@@ -518,44 +522,54 @@ h2::after {
   }
 
   .about-desc {
-    font-size: 15px;
+    font-size: 16px;
     max-width: 100%;
   }
 
-  /* Stats — same flex row, scaled */
+  /* Stats stay horizontal row — just scaled */
 
   .about-stats {
-    gap: 12px;
-    margin-top: 30px;
-    margin-bottom: 28px;
+    gap: 14px;
+    margin-top: 36px;
+    margin-bottom: 32px;
   }
 
   .stat {
     min-width: 0;
+    padding: 22px 18px;
     flex: 1;
-    padding: 20px 12px;
   }
 
   .stat h3 {
-    font-size: 30px;
+    font-size: 32px;
   }
 
   .stat p {
-    font-size: 12px;
+    font-size: 13px;
   }
 
-  /* Buttons — same side-by-side row */
+  /* Buttons stay side by side */
+
+  .about-buttons {
+    gap: 12px;
+  }
 
   .btn-primary,
   .btn-outline {
-    padding: 12px 22px;
-    font-size: 14px;
+    padding: 13px 24px;
+    font-size: 15px;
   }
 
-  /* About portrait — scaled width, same position */
+  /* About image — constrained width */
+
+  .about-visual {
+    width: 100%;
+    justify-content: flex-start;
+  }
 
   .image-card {
-    width: 200px;
+    width: 220px;
+    border-radius: 24px;
   }
 
   .image-card img {
@@ -563,72 +577,74 @@ h2::after {
     height: auto;
   }
 
-  /* GALLERY — same horizontal scroll, slightly smaller cards */
+  /* GALLERY — horizontal scroll, slightly smaller cards */
 
   .gallery-scroll {
     gap: 14px;
+    padding-bottom: 12px;
+    scroll-snap-type: x mandatory;
   }
 
   .gallery-scroll img {
-    width: 190px;
-    height: 270px;
+    width: 200px;
+    height: 290px;
+    scroll-snap-align: start;
   }
 
-  /* SHOWREEL — same 3-col grid, reduced height */
+  /* VIDEOS — 3-col grid stays, height reduced */
 
   .video-grid {
-    gap: 12px;
-  }
-
-  .video-grid img {
-    height: 130px;
-  }
-
-  /* WORK — same flex row, reduced padding and font */
-
-  .work-list {
     gap: 14px;
   }
 
+  .video-grid img {
+    height: 160px;
+  }
+
+  /* WORK — stays horizontal row, padding reduced */
+
+  .work-list {
+    gap: 16px;
+  }
+
   .work-item {
-    padding: 24px 18px;
+    padding: 26px 20px;
   }
 
   .work-item h3 {
-    font-size: 20px;
-    margin-bottom: 12px;
+    font-size: 22px;
+    margin-bottom: 14px;
   }
 
   .work-item p {
-    font-size: 14px;
+    font-size: 15px;
   }
 
   /* FILMS */
 
   .film-list li {
-    font-size: 16px;
-    margin-bottom: 14px;
+    font-size: 18px;
+    margin-bottom: 16px;
   }
 
   .films p {
-    font-size: 16px;
-    margin-top: 24px;
+    font-size: 18px;
+    margin-top: 28px;
   }
 
   /* CONTACT */
 
   .contact-item {
-    font-size: 16px;
-    gap: 14px;
-  }
-
-  .contact-item i {
     font-size: 18px;
   }
 
+  .contact-item i {
+    font-size: 22px;
+  }
+
   .availability {
-    font-size: 16px;
-    margin-top: 32px;
+    font-size: 17px;
+    margin-top: 36px;
   }
 
   /* POPUP */
@@ -639,9 +655,9 @@ h2::after {
   }
 
   .close {
-    top: 18px;
-    right: 18px;
-    font-size: 36px;
+    top: 20px;
+    right: 20px;
+    font-size: 38px;
   }
 
 }
