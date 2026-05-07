@@ -630,3 +630,60 @@ h2::after {
     font-size: 38px;
   }
 }
+
+
+
+/* =================================
+   FINAL OVERFLOW FIX
+================================= */
+
+@media screen and (max-width: 768px) {
+
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  * {
+    max-width: 100%;
+  }
+
+  .navbar {
+    width: 100%;
+    left: 0;
+    right: 0;
+  }
+
+  .hero,
+  .about,
+  .gallery,
+  .videos,
+  .work,
+  .films,
+  .contact {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .about-wrapper,
+  .work-list,
+  .video-grid {
+    width: 100%;
+  }
+
+  .gallery-scroll {
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .gallery-scroll img {
+    flex-shrink: 0;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+}
