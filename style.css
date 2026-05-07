@@ -44,7 +44,6 @@ body {
   display: flex;
   gap: 35px;
   list-style: none;
-  flex-wrap: wrap;
 }
 
 .nav-links a {
@@ -432,19 +431,30 @@ h2::after {
   transform: translateY(0);
 }
 
-/* ========================= */
-/* MOBILE */
-/* ========================= */
+/* =========================================
+   MOBILE RESPONSIVE CLEAN FIX
+========================================= */
 
 @media screen and (max-width: 768px) {
 
+  html,
   body {
+    width: 100%;
     overflow-x: hidden;
   }
 
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  /* NAVBAR */
+
   .navbar {
-    padding: 14px 12px;
+    width: 100%;
+    padding: 12px 10px;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
     gap: 10px;
   }
 
@@ -453,42 +463,59 @@ h2::after {
   }
 
   .nav-links {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
   }
 
   .nav-links a {
-    font-size: 12px;
+    font-size: 11px;
   }
 
   /* HERO */
 
+  .hero {
+    width: 100%;
+    height: 100vh;
+  }
+
+  .hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
   .hero h1 {
     left: 20px;
-    bottom: 90px;
+    bottom: 95px;
     font-size: 42px;
     line-height: 1.1;
   }
 
   .hero p {
     left: 20px;
-    bottom: 55px;
-    font-size: 16px;
+    bottom: 60px;
+    font-size: 15px;
   }
 
   /* SECTIONS */
 
   .about,
   .gallery,
-  .work,
-  .contact,
   .videos,
-  .films {
-    padding: 75px 20px;
+  .work,
+  .films,
+  .contact {
+    width: 100%;
+    padding: 70px 20px;
+    overflow-x: hidden;
   }
 
   h2 {
-    font-size: 38px;
+    font-size: 40px;
     margin-bottom: 35px;
   }
 
@@ -510,13 +537,13 @@ h2::after {
 
   .about-stats {
     flex-direction: column;
-    gap: 16px;
+    gap: 15px;
   }
 
   .stat {
     width: 100%;
     min-width: 100%;
-    padding: 25px;
+    padding: 24px;
   }
 
   .stat h3 {
@@ -529,6 +556,7 @@ h2::after {
 
   .about-buttons {
     flex-direction: column;
+    gap: 15px;
   }
 
   .btn-primary,
@@ -539,6 +567,8 @@ h2::after {
 
   .about-visual {
     width: 100%;
+    display: flex;
+    justify-content: center;
   }
 
   .image-card {
@@ -550,21 +580,24 @@ h2::after {
 
   .gallery-scroll {
     gap: 14px;
+    overflow-x: auto;
   }
 
   .gallery-scroll img {
     width: 170px;
     height: 250px;
+    flex-shrink: 0;
   }
 
   /* VIDEOS */
 
   .video-grid {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 20px;
   }
 
   .video-grid img {
+    width: 100%;
     height: 240px;
     object-fit: cover;
   }
@@ -628,112 +661,5 @@ h2::after {
     top: 20px;
     right: 20px;
     font-size: 38px;
-  }
-}
-
-
-
-/* =================================
-   FINAL OVERFLOW FIX
-================================= */
-
-@media screen and (max-width: 768px) {
-
-  html,
-  body {
-    width: 100%;
-    overflow-x: hidden;
-  }
-
-  * {
-    max-width: 100%;
-  }
-
-  .navbar {
-    width: 100%;
-    left: 0;
-    right: 0;
-  }
-
-  .hero,
-  .about,
-  .gallery,
-  .videos,
-  .work,
-  .films,
-  .contact {
-    width: 100%;
-    overflow-x: hidden;
-  }
-
-  .about-wrapper,
-  .work-list,
-  .video-grid {
-    width: 100%;
-  }
-
-  .gallery-scroll {
-    overflow-x: auto;
-    padding-bottom: 10px;
-  }
-
-  .gallery-scroll img {
-    flex-shrink: 0;
-  }
-
-  img,
-  video {
-    max-width: 100%;
-    height: auto;
-  }
-}
-
-
-
-/* ===== EXTRA MOBILE FIX ===== */
-
-@media screen and (max-width: 768px) {
-
-  .navbar {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 8px;
-  }
-
-  .nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-  }
-
-  .nav-links li {
-    list-style: none;
-  }
-
-  .nav-links a {
-    font-size: 11px;
-  }
-
-  .hero,
-  .about,
-  .gallery,
-  .videos,
-  .work,
-  .films,
-  .contact {
-    padding-left: 15px !important;
-    padding-right: 15px !important;
-    margin: 0 auto;
-  }
-
-  .video-grid,
-  .work-list,
-  .about-wrapper {
-    width: 100%;
-    margin: 0 auto;
   }
 }
