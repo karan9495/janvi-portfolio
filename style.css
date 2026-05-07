@@ -559,3 +559,157 @@ h2::after {
     font-size: 40px;
   }
 }
+
+
+/* =========================
+   MOBILE RESPONSIVE FIX
+========================= */
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  section {
+    padding: 70px 20px;
+  }
+
+  /* NAVBAR */
+
+  nav {
+    padding: 15px 20px;
+    flex-wrap: wrap;
+  }
+
+  nav h1,
+  .logo {
+    font-size: 18px;
+  }
+
+  nav ul {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav ul li a {
+    font-size: 12px;
+  }
+
+  /* HERO SECTION */
+
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: 120px 20px 60px;
+    align-items: flex-end;
+  }
+
+  .hero-content h1 {
+    font-size: 52px;
+    line-height: 1;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  /* ABOUT SECTION */
+
+  .about-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .about-text {
+    width: 100%;
+  }
+
+  .about-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .about-image img {
+    width: 260px;
+    height: auto;
+  }
+
+  /* STATS */
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .stat-box {
+    padding: 25px;
+  }
+
+  /* GALLERY */
+
+  .gallery-scroll {
+    gap: 14px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .gallery-scroll img {
+    width: 180px;
+    height: 260px;
+    flex-shrink: 0;
+  }
+
+  /* SHOWREEL */
+
+  .showreel-container {
+    gap: 15px;
+    overflow-x: auto;
+  }
+
+  .showreel-card {
+    min-width: 250px;
+    height: 350px;
+  }
+
+  .showreel-card img,
+  .showreel-card video {
+    object-fit: cover;
+  }
+
+  /* WORK SECTION */
+
+  .work-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .work-card {
+    padding: 30px 25px;
+  }
+
+  /* FILMOGRAPHY */
+
+  .filmography p,
+  .filmography li {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* CONTACT */
+
+  .contact p,
+  .contact a {
+    font-size: 16px;
+    word-break: break-word;
+  }
+
+  /* HEADINGS */
+
+  h2 {
+    font-size: 48px;
+  }
+
+}
