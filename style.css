@@ -687,3 +687,53 @@ h2::after {
     height: auto;
   }
 }
+
+
+
+/* ===== EXTRA MOBILE FIX ===== */
+
+@media screen and (max-width: 768px) {
+
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 8px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .nav-links li {
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .hero,
+  .about,
+  .gallery,
+  .videos,
+  .work,
+  .films,
+  .contact {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    margin: 0 auto;
+  }
+
+  .video-grid,
+  .work-list,
+  .about-wrapper {
+    width: 100%;
+    margin: 0 auto;
+  }
+}
