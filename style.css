@@ -432,12 +432,12 @@ h2::after {
 }
 
 /* =========================================
-   MOBILE RESPONSIVE
+   MOBILE — PREMIUM CINEMATIC LAYOUT
 ========================================= */
 
 @media screen and (max-width: 768px) {
 
-  /* BASE */
+  /* ── BASE ── */
 
   html,
   body {
@@ -446,35 +446,39 @@ h2::after {
     overflow-x: hidden;
   }
 
-  /* NAVBAR */
+  /* ── NAVBAR ──
+     Two-row: logo centered on top, links wrap below.
+     Keeps the glass blur feel without cramping. */
 
   .navbar {
-    padding: 12px 16px;
-    flex-wrap: nowrap;
+    padding: 14px 24px 12px;
+    flex-direction: column;
+    align-items: center;
     gap: 10px;
     width: 100%;
     box-sizing: border-box;
   }
 
   .logo {
-    font-size: 16px;
-    flex-shrink: 0;
+    font-size: 18px;
+    letter-spacing: 0.04em;
     white-space: nowrap;
   }
 
   .nav-links {
     flex-wrap: wrap;
-    gap: 6px 10px;
-    justify-content: flex-end;
-    flex: 1;
+    justify-content: center;
+    gap: 4px 16px;
   }
 
   .nav-links a {
-    font-size: 11px;
+    font-size: 12px;
+    letter-spacing: 0.03em;
     white-space: nowrap;
   }
 
-  /* HERO */
+  /* ── HERO ──
+     Full cinematic viewport. Large title, elegant subtitle. */
 
   .hero {
     width: 100%;
@@ -490,21 +494,25 @@ h2::after {
   }
 
   .hero h1 {
-    left: 20px;
-    right: 20px;
-    bottom: 90px;
-    font-size: 36px;
-    line-height: 1.2;
+    left: 28px;
+    right: 28px;
+    bottom: 110px;
+    font-size: 46px;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
   }
 
   .hero p {
-    left: 20px;
-    right: 20px;
-    bottom: 55px;
-    font-size: 14px;
+    left: 28px;
+    right: 28px;
+    bottom: 68px;
+    font-size: 16px;
+    letter-spacing: 0.04em;
   }
 
-  /* SECTIONS */
+  /* ── SECTIONS ──
+     Generous vertical breathing room. Horizontal padding is
+     wide enough to feel luxurious, not squeezed. */
 
   .about,
   .gallery,
@@ -512,24 +520,27 @@ h2::after {
   .work,
   .films,
   .contact {
-    padding: 70px 20px;
+    padding: 80px 28px;
     width: 100%;
     box-sizing: border-box;
   }
 
-  /* HEADINGS */
+  /* ── HEADINGS ── */
 
   h2 {
-    font-size: 36px;
-    margin-bottom: 35px;
+    font-size: 40px;
+    margin-bottom: 40px;
+    letter-spacing: -0.01em;
   }
 
-  /* ABOUT */
+  /* ── ABOUT ──
+     Image first (cinematic), content below. */
 
   .about-wrapper {
-    flex-direction: column;
-    gap: 35px;
+    flex-direction: column-reverse;
+    gap: 50px;
     width: 100%;
+    align-items: center;
   }
 
   .about-content {
@@ -538,36 +549,43 @@ h2::after {
   }
 
   .about-desc {
-    font-size: 15px;
-    line-height: 1.8;
+    font-size: 16px;
+    line-height: 1.85;
     max-width: 100%;
+    color: #ccc;
   }
 
+  /* Stats: 2-col grid — not a collapsed list */
+
   .about-stats {
-    flex-direction: column;
-    gap: 14px;
-    margin-top: 35px;
-    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 40px;
+    margin-bottom: 36px;
   }
 
   .stat {
-    width: 100%;
     min-width: 0;
-    padding: 22px 20px;
+    padding: 28px 16px;
     box-sizing: border-box;
+    border-radius: 18px;
   }
 
   .stat h3 {
-    font-size: 34px;
+    font-size: 38px;
+    margin-bottom: 8px;
   }
 
   .stat p {
-    font-size: 15px;
+    font-size: 14px;
+    color: #aaa;
   }
 
   .about-buttons {
     flex-direction: column;
     gap: 14px;
+    margin-top: 8px;
   }
 
   .btn-primary,
@@ -575,7 +593,11 @@ h2::after {
     width: 100%;
     text-align: center;
     box-sizing: border-box;
+    padding: 16px 28px;
+    font-size: 16px;
   }
+
+  /* Full-width portrait — feels editorial */
 
   .about-visual {
     width: 100%;
@@ -583,114 +605,169 @@ h2::after {
   }
 
   .image-card {
-    width: 100%;
-    max-width: 260px;
-    border-radius: 20px;
+    width: 75%;
+    max-width: 320px;
+    border-radius: 24px;
   }
 
   .image-card img {
     width: 100%;
     height: auto;
+    display: block;
   }
 
-  /* GALLERY — horizontal scroll preserved */
+  /* ── GALLERY — horizontal scroll, cinematic card size ── */
 
   .gallery-scroll {
-    gap: 14px;
+    gap: 16px;
     overflow-x: auto;
     overflow-y: visible;
-    padding-bottom: 12px;
+    padding-bottom: 14px;
     width: 100%;
+    scroll-snap-type: x mandatory;
   }
 
   .gallery-scroll img {
-    width: 160px;
-    height: 240px;
+    width: 200px;
+    height: 300px;
     flex-shrink: 0;
+    border-radius: 16px;
+    scroll-snap-align: start;
   }
 
-  /* VIDEOS */
+  /* ── SHOWREEL — 2 columns on mobile ── */
 
   .video-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
   }
 
   .video-grid img {
     width: 100%;
-    height: 220px;
+    height: 180px;
     object-fit: cover;
+    border-radius: 16px;
   }
 
-  /* WORK — stacked on mobile */
+  /* ── WORK — stacked, spacious ── */
 
   .work-list {
     flex-direction: column;
-    gap: 18px;
+    gap: 20px;
     width: 100%;
   }
 
   .work-item {
     width: 100%;
-    padding: 26px 22px;
+    padding: 34px 28px;
     box-sizing: border-box;
+    border-radius: 20px;
   }
 
   .work-item h3 {
     font-size: 26px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
   }
 
   .work-item p {
     font-size: 16px;
-  }
-
-  /* FILMS */
-
-  .film-list li {
-    font-size: 17px;
     line-height: 1.7;
-    margin-bottom: 16px;
+    color: #c8c8c8;
   }
 
-  .films p {
-    font-size: 17px;
-  }
+  /* ── FILMS ── */
 
-  /* CONTACT */
-
-  .contact-info {
+  .film-list {
     margin-top: 30px;
   }
 
+  .film-list li {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #ddd;
+  }
+
+  .films p {
+    font-size: 18px;
+    margin-top: 30px;
+  }
+
+  /* ── CONTACT ── */
+
+  .contact-info {
+    margin-top: 36px;
+    gap: 28px;
+  }
+
   .contact-item {
-    font-size: 15px;
-    gap: 12px;
+    font-size: 18px;
+    gap: 16px;
     word-break: break-word;
   }
 
   .contact-item i {
-    font-size: 18px;
+    font-size: 22px;
     flex-shrink: 0;
   }
 
   .availability {
-    font-size: 16px;
-    line-height: 1.7;
-    margin-top: 30px;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 36px;
   }
 
-  /* POPUP */
+  /* ── POPUP ── */
 
   .popup-img {
-    max-width: 95%;
-    max-height: 85%;
+    max-width: 96%;
+    max-height: 88%;
+    border-radius: 16px;
   }
 
   .close {
-    top: 18px;
-    right: 18px;
-    font-size: 36px;
+    top: 20px;
+    right: 22px;
+    font-size: 40px;
+  }
+
+}
+
+/* ── Very small screens (≤ 420px) ──
+   Showreel drops to single column, hero title scales down slightly. */
+
+@media screen and (max-width: 420px) {
+
+  .hero h1 {
+    font-size: 38px;
+    bottom: 100px;
+  }
+
+  .hero p {
+    font-size: 14px;
+    bottom: 62px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .video-grid img {
+    height: 230px;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  .about,
+  .gallery,
+  .videos,
+  .work,
+  .films,
+  .contact {
+    padding: 70px 20px;
   }
 
 }
