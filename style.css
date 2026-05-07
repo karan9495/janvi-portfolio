@@ -432,87 +432,64 @@ h2::after {
 }
 
 /* =========================================
-   MOBILE — PREMIUM CINEMATIC LAYOUT
+   MOBILE — ONE CLEAN QUERY, DESKTOP STRUCTURE PRESERVED
+   All flex rows stay rows. All grids stay grids.
+   Only spacing and font sizes scale down.
 ========================================= */
 
 @media screen and (max-width: 768px) {
 
-  /* ── BASE ── */
+  /* BASE */
 
-  html,
-  body {
+  html, body {
     width: 100%;
     max-width: 100%;
     overflow-x: hidden;
   }
 
-  /* ── NAVBAR ──
-     Two-row: logo centered on top, links wrap below.
-     Keeps the glass blur feel without cramping. */
+  /* NAVBAR — stays horizontal row, padding tightened */
 
   .navbar {
-    padding: 14px 24px 12px;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    box-sizing: border-box;
+    padding: 14px 20px;
   }
 
   .logo {
-    font-size: 18px;
-    letter-spacing: 0.04em;
-    white-space: nowrap;
+    font-size: 17px;
   }
 
   .nav-links {
+    gap: 14px;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 4px 16px;
+    justify-content: flex-end;
   }
 
   .nav-links a {
     font-size: 12px;
-    letter-spacing: 0.03em;
     white-space: nowrap;
   }
 
-  /* ── HERO ──
-     Full cinematic viewport. Large title, elegant subtitle. */
+  /* HERO — full viewport, text scaled */
 
   .hero {
-    width: 100%;
     height: 100svh;
-    overflow: hidden;
-  }
-
-  .hero img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
   }
 
   .hero h1 {
-    left: 28px;
-    right: 28px;
-    bottom: 110px;
-    font-size: 46px;
+    left: 24px;
+    right: 24px;
+    bottom: 100px;
+    font-size: 44px;
     line-height: 1.15;
-    letter-spacing: -0.01em;
   }
 
   .hero p {
-    left: 28px;
-    right: 28px;
-    bottom: 68px;
+    left: 24px;
+    right: 24px;
+    bottom: 62px;
     font-size: 16px;
-    letter-spacing: 0.04em;
   }
 
-  /* ── SECTIONS ──
-     Generous vertical breathing room. Horizontal padding is
-     wide enough to feel luxurious, not squeezed. */
+  /* SECTIONS — scaled padding, no layout change */
 
   .about,
   .gallery,
@@ -520,254 +497,167 @@ h2::after {
   .work,
   .films,
   .contact {
-    padding: 80px 28px;
-    width: 100%;
+    padding: 80px 24px;
     box-sizing: border-box;
   }
 
-  /* ── HEADINGS ── */
+  /* HEADINGS */
 
   h2 {
-    font-size: 40px;
+    font-size: 38px;
     margin-bottom: 40px;
-    letter-spacing: -0.01em;
   }
 
-  /* ── ABOUT ──
-     Image first (cinematic), content below. */
+  /* ABOUT — only this becomes column: 350px image + text
+     side by side is physically impossible on a 390px screen */
 
   .about-wrapper {
-    flex-direction: column-reverse;
-    gap: 50px;
-    width: 100%;
-    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    align-items: flex-start;
   }
 
   .about-content {
     width: 100%;
-    max-width: 100%;
   }
 
   .about-desc {
     font-size: 16px;
-    line-height: 1.85;
     max-width: 100%;
-    color: #ccc;
   }
 
-  /* Stats: 2-col grid — not a collapsed list */
+  /* Stats stay horizontal row — just scaled */
 
   .about-stats {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    margin-top: 40px;
-    margin-bottom: 36px;
+    gap: 14px;
+    margin-top: 36px;
+    margin-bottom: 32px;
   }
 
   .stat {
     min-width: 0;
-    padding: 28px 16px;
-    box-sizing: border-box;
-    border-radius: 18px;
+    padding: 22px 18px;
+    flex: 1;
   }
 
   .stat h3 {
-    font-size: 38px;
-    margin-bottom: 8px;
+    font-size: 32px;
   }
 
   .stat p {
-    font-size: 14px;
-    color: #aaa;
+    font-size: 13px;
   }
 
+  /* Buttons stay side by side */
+
   .about-buttons {
-    flex-direction: column;
-    gap: 14px;
-    margin-top: 8px;
+    gap: 12px;
   }
 
   .btn-primary,
   .btn-outline {
-    width: 100%;
-    text-align: center;
-    box-sizing: border-box;
-    padding: 16px 28px;
-    font-size: 16px;
+    padding: 13px 24px;
+    font-size: 15px;
   }
 
-  /* Full-width portrait — feels editorial */
+  /* About image — constrained width */
 
   .about-visual {
     width: 100%;
-    justify-content: center;
+    justify-content: flex-start;
   }
 
   .image-card {
-    width: 75%;
-    max-width: 320px;
+    width: 220px;
     border-radius: 24px;
   }
 
   .image-card img {
     width: 100%;
     height: auto;
-    display: block;
   }
 
-  /* ── GALLERY — horizontal scroll, cinematic card size ── */
+  /* GALLERY — horizontal scroll, slightly smaller cards */
 
   .gallery-scroll {
-    gap: 16px;
-    overflow-x: auto;
-    overflow-y: visible;
-    padding-bottom: 14px;
-    width: 100%;
+    gap: 14px;
+    padding-bottom: 12px;
     scroll-snap-type: x mandatory;
   }
 
   .gallery-scroll img {
     width: 200px;
-    height: 300px;
-    flex-shrink: 0;
-    border-radius: 16px;
+    height: 290px;
     scroll-snap-align: start;
   }
 
-  /* ── SHOWREEL — 2 columns on mobile ── */
+  /* VIDEOS — 3-col grid stays, height reduced */
 
   .video-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
+    gap: 14px;
   }
 
   .video-grid img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 16px;
+    height: 160px;
   }
 
-  /* ── WORK — stacked, spacious ── */
+  /* WORK — stays horizontal row, padding reduced */
 
   .work-list {
-    flex-direction: column;
-    gap: 20px;
-    width: 100%;
+    gap: 16px;
   }
 
   .work-item {
-    width: 100%;
-    padding: 34px 28px;
-    box-sizing: border-box;
-    border-radius: 20px;
+    padding: 26px 20px;
   }
 
   .work-item h3 {
-    font-size: 26px;
+    font-size: 22px;
     margin-bottom: 14px;
-    letter-spacing: -0.01em;
   }
 
   .work-item p {
-    font-size: 16px;
-    line-height: 1.7;
-    color: #c8c8c8;
+    font-size: 15px;
   }
 
-  /* ── FILMS ── */
-
-  .film-list {
-    margin-top: 30px;
-  }
+  /* FILMS */
 
   .film-list li {
-    font-size: 19px;
-    line-height: 1.6;
-    margin-bottom: 20px;
-    color: #ddd;
+    font-size: 18px;
+    margin-bottom: 16px;
   }
 
   .films p {
     font-size: 18px;
-    margin-top: 30px;
+    margin-top: 28px;
   }
 
-  /* ── CONTACT ── */
-
-  .contact-info {
-    margin-top: 36px;
-    gap: 28px;
-  }
+  /* CONTACT */
 
   .contact-item {
     font-size: 18px;
-    gap: 16px;
-    word-break: break-word;
   }
 
   .contact-item i {
     font-size: 22px;
-    flex-shrink: 0;
   }
 
   .availability {
     font-size: 17px;
-    line-height: 1.8;
     margin-top: 36px;
   }
 
-  /* ── POPUP ── */
+  /* POPUP */
 
   .popup-img {
     max-width: 96%;
     max-height: 88%;
-    border-radius: 16px;
   }
 
   .close {
     top: 20px;
-    right: 22px;
-    font-size: 40px;
-  }
-
-}
-
-/* ── Very small screens (≤ 420px) ──
-   Showreel drops to single column, hero title scales down slightly. */
-
-@media screen and (max-width: 420px) {
-
-  .hero h1 {
+    right: 20px;
     font-size: 38px;
-    bottom: 100px;
-  }
-
-  .hero p {
-    font-size: 14px;
-    bottom: 62px;
-  }
-
-  .video-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .video-grid img {
-    height: 230px;
-  }
-
-  h2 {
-    font-size: 34px;
-  }
-
-  .about,
-  .gallery,
-  .videos,
-  .work,
-  .films,
-  .contact {
-    padding: 70px 20px;
   }
 
 }
