@@ -439,57 +439,66 @@ h2::after {
 
 @media screen and (max-width: 768px) {
 
-  /* BASE */
-
   html, body {
-    width: 100%;
-    max-width: 100%;
     overflow-x: hidden;
+    width: 100%;
   }
 
-  /* NAVBAR — single horizontal row, compact */
+  /* NAVBAR — professional single-row layout */
 
   .navbar {
-    padding: 12px 16px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
   }
 
   .logo {
-    font-size: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    flex-shrink: 0;
   }
 
   .nav-links {
-    gap: 8px;
+    display: flex;
+    gap: 6px;
+    list-style: none;
     flex-wrap: nowrap;
-    justify-content: flex-end;
+  }
+
+  .nav-links li {
+    flex-shrink: 0;
   }
 
   .nav-links a {
-    font-size: 9px;
+    font-size: 8px;
+    text-decoration: none;
+    color: white;
     white-space: nowrap;
   }
 
-  /* HERO — positioned higher, smaller text */
+  /* HERO — compact positioning */
 
   .hero {
     height: 100svh;
   }
 
   .hero h1 {
-    left: 20px;
-    right: 20px;
-    bottom: 80px;
-    font-size: 36px;
+    left: 18px;
+    right: 18px;
+    bottom: 70px;
+    font-size: 32px;
     line-height: 1.1;
   }
 
   .hero p {
-    left: 20px;
-    right: 20px;
-    bottom: 52px;
-    font-size: 14px;
+    left: 18px;
+    right: 18px;
+    bottom: 45px;
+    font-size: 13px;
   }
 
-  /* SECTIONS — scaled padding, no layout change */
+  /* SECTIONS */
 
   .about,
   .gallery,
@@ -497,23 +506,24 @@ h2::after {
   .work,
   .films,
   .contact {
-    padding: 80px 24px;
-    box-sizing: border-box;
+    padding: 60px 18px;
   }
 
   /* HEADINGS */
 
   h2 {
-    font-size: 32px;
-    margin-bottom: 32px;
+    font-size: 28px;
+    margin-bottom: 24px;
   }
 
-  /* ABOUT — horizontal like desktop, image on right */
+  /* ABOUT — horizontal: text left, image right */
 
   .about-wrapper {
+    display: flex;
     flex-direction: row;
-    gap: 24px;
+    justify-content: space-between;
     align-items: center;
+    gap: 20px;
   }
 
   .about-content {
@@ -522,55 +532,60 @@ h2::after {
   }
 
   .about-desc {
-    font-size: 14px;
-    max-width: 100%;
-  }
-
-  /* Stats horizontal */
-
-  .about-stats {
-    gap: 10px;
-    margin-top: 24px;
+    font-size: 13px;
+    line-height: 1.8;
     margin-bottom: 20px;
   }
 
+  /* Stats */
+
+  .about-stats {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0;
+  }
+
   .stat {
-    min-width: 0;
-    padding: 16px 12px;
     flex: 1;
+    padding: 14px 8px;
+    min-width: 0;
   }
 
   .stat h3 {
-    font-size: 24px;
+    font-size: 22px;
+    margin-bottom: 6px;
   }
 
   .stat p {
-    font-size: 11px;
+    font-size: 10px;
   }
 
-  /* Buttons side by side */
+  /* Buttons */
 
   .about-buttons {
-    gap: 10px;
+    display: flex;
+    gap: 8px;
   }
 
   .btn-primary,
   .btn-outline {
-    padding: 10px 20px;
-    font-size: 13px;
+    padding: 8px 16px;
+    font-size: 11px;
+    border-radius: 40px;
     white-space: nowrap;
   }
 
-  /* About image on right */
+  /* Image on right */
 
   .about-visual {
     flex: 0 0 auto;
+    display: flex;
     justify-content: flex-end;
   }
 
   .image-card {
-    width: 160px;
-    border-radius: 20px;
+    width: 140px;
+    border-radius: 16px;
   }
 
   .image-card img {
@@ -578,74 +593,77 @@ h2::after {
     height: auto;
   }
 
-  /* GALLERY — horizontal scroll, compact cards */
+  /* GALLERY */
 
   .gallery-scroll {
-    gap: 12px;
-    padding-bottom: 12px;
-  }
-
-  .gallery-scroll img {
-    width: 160px;
-    height: 230px;
-  }
-
-  /* VIDEOS — 3-col grid, compact height */
-
-  .video-grid {
     gap: 10px;
   }
 
-  .video-grid img {
-    height: 140px;
+  .gallery-scroll img {
+    width: 140px;
+    height: 200px;
   }
 
-  /* WORK — horizontal row, compact */
+  /* SHOWREEL */
+
+  .video-grid {
+    gap: 8px;
+  }
+
+  .video-grid img {
+    height: 120px;
+  }
+
+  /* WORK */
 
   .work-list {
-    gap: 12px;
+    gap: 10px;
   }
 
   .work-item {
-    padding: 18px 14px;
+    padding: 14px 12px;
   }
 
   .work-item h3 {
-    font-size: 17px;
-    margin-bottom: 10px;
-    line-height: 1.2;
+    font-size: 15px;
+    margin-bottom: 8px;
   }
 
   .work-item p {
-    font-size: 12px;
+    font-size: 11px;
     line-height: 1.5;
   }
 
   /* FILMS */
 
   .film-list li {
-    font-size: 18px;
-    margin-bottom: 16px;
+    font-size: 16px;
+    margin-bottom: 12px;
   }
 
   .films p {
-    font-size: 18px;
-    margin-top: 28px;
+    font-size: 16px;
+    margin-top: 20px;
   }
 
   /* CONTACT */
 
+  .contact-info {
+    gap: 16px;
+  }
+
   .contact-item {
-    font-size: 18px;
+    font-size: 16px;
+    gap: 12px;
   }
 
   .contact-item i {
-    font-size: 22px;
+    font-size: 18px;
   }
 
   .availability {
-    font-size: 17px;
-    margin-top: 36px;
+    font-size: 15px;
+    margin-top: 24px;
   }
 
   /* POPUP */
@@ -656,9 +674,9 @@ h2::after {
   }
 
   .close {
-    top: 20px;
-    right: 20px;
-    font-size: 38px;
+    top: 16px;
+    right: 16px;
+    font-size: 36px;
   }
 
 }
