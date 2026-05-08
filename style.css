@@ -25,7 +25,7 @@ body {
   position: fixed;
   top: 0;
   width: 100%;
-  padding: 22px 70px;
+  padding: clamp(12px, 1.5vw, 22px) clamp(16px, 4vw, 70px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -35,22 +35,23 @@ body {
 }
 
 .logo {
-  font-size: 20px;
+  font-size: clamp(14px, 1.5vw, 20px);
   font-weight: 600;
   color: white;
 }
 
 .nav-links {
   display: flex;
-  gap: 35px;
+  gap: clamp(8px, 2.5vw, 35px);
   list-style: none;
 }
 
 .nav-links a {
   text-decoration: none;
   color: white;
-  font-size: 17px;
+  font-size: clamp(10px, 1.2vw, 17px);
   transition: 0.3s;
+  white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -87,18 +88,21 @@ body {
 
 .hero h1 {
   position: absolute;
-  left: 70px;
-  bottom: 120px;
-  font-size: 72px;
+  left: clamp(16px, 5vw, 70px);
+  right: clamp(16px, 5vw, 70px);
+  bottom: clamp(60px, 10vw, 120px);
+  font-size: clamp(28px, 5vw, 72px);
   font-weight: 700;
   z-index: 2;
+  line-height: 1.1;
 }
 
 .hero p {
   position: absolute;
-  left: 70px;
-  bottom: 75px;
-  font-size: 24px;
+  left: clamp(16px, 5vw, 70px);
+  right: clamp(16px, 5vw, 70px);
+  bottom: clamp(40px, 6vw, 75px);
+  font-size: clamp(12px, 1.8vw, 24px);
   z-index: 2;
   color: #ddd;
 }
@@ -113,7 +117,7 @@ body {
 .contact,
 .videos,
 .films {
-  padding: 110px 70px;
+  padding: clamp(50px, 8vw, 110px) clamp(16px, 5vw, 70px);
   background: #000;
 }
 
@@ -122,8 +126,8 @@ body {
 /* ========================= */
 
 h2 {
-  font-size: 58px;
-  margin-bottom: 50px;
+  font-size: clamp(24px, 4vw, 58px);
+  margin-bottom: clamp(20px, 3vw, 50px);
   position: relative;
   display: inline-block;
 }
@@ -133,7 +137,7 @@ h2::after {
   position: absolute;
   left: 0;
   bottom: -14px;
-  width: 55px;
+  width: clamp(30px, 4vw, 55px);
   height: 4px;
   background: white;
   border-radius: 10px;
@@ -147,7 +151,7 @@ h2::after {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 70px;
+  gap: clamp(20px, 5vw, 70px);
 }
 
 .about-content {
@@ -155,51 +159,53 @@ h2::after {
 }
 
 .about-desc {
-  font-size: 20px;
+  font-size: clamp(13px, 1.5vw, 20px);
   line-height: 1.9;
   color: #d6d6d6;
-  margin-bottom: 35px;
+  margin-bottom: clamp(20px, 2.5vw, 35px);
   max-width: 800px;
 }
 
 .about-stats {
   display: flex;
-  gap: 30px;
-  margin-top: 50px;
-  margin-bottom: 45px;
+  gap: clamp(10px, 2vw, 30px);
+  margin-top: clamp(20px, 3vw, 50px);
+  margin-bottom: clamp(20px, 2.5vw, 45px);
 }
 
 .stat {
   background: #111;
   border: 1px solid #242424;
-  padding: 35px 45px;
+  padding: clamp(12px, 2vw, 35px) clamp(10px, 3vw, 45px);
   border-radius: 20px;
-  min-width: 180px;
+  min-width: clamp(80px, 12vw, 180px);
   text-align: center;
+  flex: 1;
 }
 
 .stat h3 {
-  font-size: 48px;
+  font-size: clamp(22px, 3vw, 48px);
   margin-bottom: 10px;
 }
 
 .stat p {
   color: #bbb;
-  font-size: 18px;
+  font-size: clamp(10px, 1.2vw, 18px);
 }
 
 .about-buttons {
   display: flex;
-  gap: 20px;
+  gap: clamp(10px, 1.5vw, 20px);
 }
 
 .btn-primary,
 .btn-outline {
-  padding: 15px 34px;
+  padding: clamp(10px, 1.2vw, 15px) clamp(16px, 2.5vw, 34px);
   border-radius: 40px;
   text-decoration: none;
-  font-size: 17px;
+  font-size: clamp(12px, 1.2vw, 17px);
   transition: 0.3s;
+  white-space: nowrap;
 }
 
 .btn-primary {
@@ -229,7 +235,7 @@ h2::after {
 }
 
 .image-card {
-  width: 350px;
+  width: clamp(160px, 25vw, 350px);
   border-radius: 30px;
   overflow: hidden;
 }
@@ -246,7 +252,7 @@ h2::after {
 
 .gallery-scroll {
   display: flex;
-  gap: 22px;
+  gap: clamp(12px, 2vw, 22px);
   overflow-x: auto;
   padding-bottom: 15px;
   scroll-behavior: smooth;
@@ -262,8 +268,8 @@ h2::after {
 }
 
 .gallery-scroll img {
-  width: 250px;
-  height: 360px;
+  width: clamp(140px, 20vw, 250px);
+  height: clamp(200px, 28vw, 360px);
   object-fit: cover;
   border-radius: 18px;
   cursor: pointer;
@@ -282,13 +288,13 @@ h2::after {
 .video-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
+  gap: clamp(10px, 2vw, 30px);
 }
 
 .video-grid img {
   width: 100%;
-  height: 420px;
-  object-fit: contain;
+  height: clamp(140px, 25vw, 420px);
+  object-fit: cover;
   background: #111;
   border-radius: 20px;
   transition: 0.3s;
@@ -304,25 +310,27 @@ h2::after {
 
 .work-list {
   display: flex;
-  gap: 35px;
+  gap: clamp(10px, 2.5vw, 35px);
 }
 
 .work-item {
   background: #111;
   border-radius: 22px;
-  padding: 40px;
+  padding: clamp(16px, 3vw, 40px);
   flex: 1;
   border: 1px solid #1e1e1e;
+  min-width: 0;
 }
 
 .work-item h3 {
-  font-size: 34px;
-  margin-bottom: 25px;
+  font-size: clamp(14px, 2.5vw, 34px);
+  margin-bottom: clamp(10px, 1.5vw, 25px);
+  line-height: 1.2;
 }
 
 .work-item p {
-  font-size: 22px;
-  line-height: 1.7;
+  font-size: clamp(11px, 1.5vw, 22px);
+  line-height: 1.6;
   color: #d4d4d4;
 }
 
@@ -336,14 +344,14 @@ h2::after {
 }
 
 .film-list li {
-  margin-bottom: 22px;
-  font-size: 28px;
+  margin-bottom: clamp(12px, 1.5vw, 22px);
+  font-size: clamp(14px, 2vw, 28px);
   color: #e4e4e4;
 }
 
 .films p {
-  margin-top: 35px;
-  font-size: 28px;
+  margin-top: clamp(20px, 2.5vw, 35px);
+  font-size: clamp(14px, 2vw, 28px);
 }
 
 .films a {
@@ -357,22 +365,23 @@ h2::after {
 .contact-info {
   display: flex;
   flex-direction: column;
-  gap: 25px;
-  margin-top: 40px;
+  gap: clamp(15px, 2vw, 25px);
+  margin-top: clamp(20px, 2.5vw, 40px);
 }
 
 .contact-item {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: clamp(10px, 1.5vw, 18px);
   text-decoration: none;
   color: white;
-  font-size: 28px;
+  font-size: clamp(14px, 2vw, 28px);
   transition: 0.3s ease;
+  word-break: break-word;
 }
 
 .contact-item i {
-  font-size: 30px;
+  font-size: clamp(16px, 2vw, 30px);
 }
 
 .contact-item:hover {
@@ -381,8 +390,8 @@ h2::after {
 }
 
 .availability {
-  margin-top: 45px;
-  font-size: 28px;
+  margin-top: clamp(24px, 2.5vw, 45px);
+  font-size: clamp(14px, 2vw, 28px);
   color: #ddd;
 }
 
@@ -432,84 +441,21 @@ h2::after {
 }
 
 /* =========================================
-   MOBILE — DESKTOP LAYOUT SCALED DOWN
-   No structural changes. No stacking. No redesign.
-   Only values reduced proportionally.
+   MOBILE — Only for physical constraints
+   Desktop CSS now scales automatically with clamp()
 ========================================= */
 
 @media screen and (max-width: 768px) {
 
   html, body {
-    width: 100%;
-    max-width: 100%;
     overflow-x: hidden;
   }
 
-  /* NAVBAR — scaled down to fit all links in one row like desktop */
-
-  .navbar {
-    padding: 12px 16px;
-  }
-
-  .logo {
-    font-size: 14px;
-  }
-
-  .nav-links {
-    gap: 8px;
-  }
-
-  .nav-links a {
-    font-size: 9px;
-    white-space: nowrap;
-  }
-
-  /* HERO — scaled down for mobile */
-
-  .hero {
-    height: 100svh;
-  }
-
-  .hero h1 {
-    left: 20px;
-    right: 20px;
-    bottom: 80px;
-    font-size: 32px;
-    line-height: 1.1;
-  }
-
-  .hero p {
-    left: 20px;
-    right: 20px;
-    bottom: 52px;
-    font-size: 13px;
-  }
-
-  /* SECTIONS — scaled down */
-
-  .about,
-  .gallery,
-  .videos,
-  .work,
-  .films,
-  .contact {
-    padding: 60px 18px;
-    box-sizing: border-box;
-  }
-
-  /* HEADINGS */
-
-  h2 {
-    font-size: 28px;
-    margin-bottom: 28px;
-  }
-
-  /* ABOUT — column only because 350px image + text
-     cannot physically coexist on a 390px screen */
+  /* ABOUT — Column layout only on small screens where 350px
+     image + text side-by-side is physically impossible */
 
   .about-wrapper {
     flex-direction: column;
-    gap: 36px;
     align-items: flex-start;
   }
 
@@ -517,128 +463,12 @@ h2::after {
     width: 100%;
   }
 
-  .about-desc {
-    font-size: 13px;
-    max-width: 100%;
-  }
-
-  /* Stats — compact flex row */
-
-  .about-stats {
-    gap: 8px;
-    margin-top: 24px;
-    margin-bottom: 20px;
-  }
-
-  .stat {
-    min-width: 0;
-    flex: 1;
-    padding: 14px 8px;
-  }
-
-  .stat h3 {
-    font-size: 22px;
-  }
-
-  .stat p {
-    font-size: 9px;
-  }
-
-  /* Buttons — same side-by-side row */
-
-  .about-buttons {
-    gap: 12px;
-  }
-
-  .btn-primary,
-  .btn-outline {
-    padding: 12px 22px;
-    font-size: 14px;
-  }
-
-  /* About portrait */
-
-  .image-card {
-    width: 160px;
-  }
-
-  .image-card img {
+  .about-visual {
     width: 100%;
-    height: auto;
+    justify-content: flex-start;
   }
 
-  /* GALLERY — horizontal scroll, compact cards */
-
-  .gallery-scroll {
-    gap: 12px;
-  }
-
-  .gallery-scroll img {
-    width: 160px;
-    height: 230px;
-  }
-
-  /* SHOWREEL — 3-col grid, compact */
-
-  .video-grid {
-    gap: 10px;
-  }
-
-  .video-grid img {
-    height: 140px;
-    object-fit: cover;
-  }
-
-  /* WORK — flex row, compact */
-
-  .work-list {
-    gap: 10px;
-  }
-
-  .work-item {
-    padding: 16px 12px;
-  }
-
-  .work-item h3 {
-    font-size: 14px;
-    margin-bottom: 8px;
-    line-height: 1.2;
-  }
-
-  .work-item p {
-    font-size: 10px;
-    line-height: 1.4;
-  }
-
-  /* FILMS */
-
-  .film-list li {
-    font-size: 14px;
-    margin-bottom: 12px;
-  }
-
-  .films p {
-    font-size: 14px;
-    margin-top: 20px;
-  }
-
-  /* CONTACT */
-
-  .contact-item {
-    font-size: 14px;
-    gap: 12px;
-  }
-
-  .contact-item i {
-    font-size: 16px;
-  }
-
-  .availability {
-    font-size: 14px;
-    margin-top: 24px;
-  }
-
-  /* POPUP */
+  /* POPUP adjustments for small screens */
 
   .popup-img {
     max-width: 96%;
