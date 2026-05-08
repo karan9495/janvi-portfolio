@@ -447,46 +447,46 @@ h2::after {
     overflow-x: hidden;
   }
 
-  /* NAVBAR — stays horizontal row, padding tightened */
+  /* NAVBAR — single horizontal row, compact */
 
   .navbar {
-    padding: 14px 20px;
+    padding: 12px 16px;
   }
 
   .logo {
-    font-size: 17px;
+    font-size: 14px;
   }
 
   .nav-links {
-    gap: 14px;
-    flex-wrap: wrap;
+    gap: 8px;
+    flex-wrap: nowrap;
     justify-content: flex-end;
   }
 
   .nav-links a {
-    font-size: 12px;
+    font-size: 9px;
     white-space: nowrap;
   }
 
-  /* HERO — full viewport, text scaled */
+  /* HERO — positioned higher, smaller text */
 
   .hero {
     height: 100svh;
   }
 
   .hero h1 {
-    left: 24px;
-    right: 24px;
-    bottom: 100px;
-    font-size: 44px;
-    line-height: 1.15;
+    left: 20px;
+    right: 20px;
+    bottom: 80px;
+    font-size: 36px;
+    line-height: 1.1;
   }
 
   .hero p {
-    left: 24px;
-    right: 24px;
-    bottom: 62px;
-    font-size: 16px;
+    left: 20px;
+    right: 20px;
+    bottom: 52px;
+    font-size: 14px;
   }
 
   /* SECTIONS — scaled padding, no layout change */
@@ -504,72 +504,73 @@ h2::after {
   /* HEADINGS */
 
   h2 {
-    font-size: 38px;
-    margin-bottom: 40px;
+    font-size: 32px;
+    margin-bottom: 32px;
   }
 
-  /* ABOUT — only this becomes column: 350px image + text
-     side by side is physically impossible on a 390px screen */
+  /* ABOUT — horizontal like desktop, image on right */
 
   .about-wrapper {
-    flex-direction: column;
-    gap: 40px;
-    align-items: flex-start;
+    flex-direction: row;
+    gap: 24px;
+    align-items: center;
   }
 
   .about-content {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
   }
 
   .about-desc {
-    font-size: 16px;
+    font-size: 14px;
     max-width: 100%;
   }
 
-  /* Stats stay horizontal row — just scaled */
+  /* Stats horizontal */
 
   .about-stats {
-    gap: 14px;
-    margin-top: 36px;
-    margin-bottom: 32px;
+    gap: 10px;
+    margin-top: 24px;
+    margin-bottom: 20px;
   }
 
   .stat {
     min-width: 0;
-    padding: 22px 18px;
+    padding: 16px 12px;
     flex: 1;
   }
 
   .stat h3 {
-    font-size: 32px;
+    font-size: 24px;
   }
 
   .stat p {
-    font-size: 13px;
+    font-size: 11px;
   }
 
-  /* Buttons stay side by side */
+  /* Buttons side by side */
 
   .about-buttons {
-    gap: 12px;
+    gap: 10px;
   }
 
   .btn-primary,
   .btn-outline {
-    padding: 13px 24px;
-    font-size: 15px;
+    padding: 10px 20px;
+    font-size: 13px;
+    white-space: nowrap;
   }
 
-  /* About image — constrained width */
+  /* About image on right */
 
   .about-visual {
-    width: 100%;
-    justify-content: flex-start;
+    flex: 0 0 auto;
+    justify-content: flex-end;
   }
 
   .image-card {
-    width: 220px;
-    border-radius: 24px;
+    width: 160px;
+    border-radius: 20px;
   }
 
   .image-card img {
@@ -577,47 +578,47 @@ h2::after {
     height: auto;
   }
 
-  /* GALLERY — horizontal scroll, slightly smaller cards */
+  /* GALLERY — horizontal scroll, compact cards */
 
   .gallery-scroll {
-    gap: 14px;
+    gap: 12px;
     padding-bottom: 12px;
-    scroll-snap-type: x mandatory;
   }
 
   .gallery-scroll img {
-    width: 200px;
-    height: 290px;
-    scroll-snap-align: start;
+    width: 160px;
+    height: 230px;
   }
 
-  /* VIDEOS — 3-col grid stays, height reduced */
+  /* VIDEOS — 3-col grid, compact height */
 
   .video-grid {
-    gap: 14px;
+    gap: 10px;
   }
 
   .video-grid img {
-    height: 160px;
+    height: 140px;
   }
 
-  /* WORK — stays horizontal row, padding reduced */
+  /* WORK — horizontal row, compact */
 
   .work-list {
-    gap: 16px;
+    gap: 12px;
   }
 
   .work-item {
-    padding: 26px 20px;
+    padding: 18px 14px;
   }
 
   .work-item h3 {
-    font-size: 22px;
-    margin-bottom: 14px;
+    font-size: 17px;
+    margin-bottom: 10px;
+    line-height: 1.2;
   }
 
   .work-item p {
-    font-size: 15px;
+    font-size: 12px;
+    line-height: 1.5;
   }
 
   /* FILMS */
