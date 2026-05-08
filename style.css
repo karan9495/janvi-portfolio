@@ -445,47 +445,47 @@ h2::after {
     overflow-x: hidden;
   }
 
-  /* NAVBAR — same horizontal row, tighter padding/gaps */
+  /* NAVBAR — scaled down to fit all links in one row like desktop */
 
   .navbar {
-    padding: 14px 20px;
+    padding: 12px 16px;
   }
 
   .logo {
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .nav-links {
-    gap: 12px;
+    gap: 8px;
   }
 
   .nav-links a {
-    font-size: 11px;
+    font-size: 9px;
     white-space: nowrap;
   }
 
-  /* HERO — full cinematic height, text scaled */
+  /* HERO — scaled down for mobile */
 
   .hero {
     height: 100svh;
   }
 
   .hero h1 {
-    left: 24px;
-    right: 24px;
-    bottom: 90px;
-    font-size: 38px;
+    left: 20px;
+    right: 20px;
+    bottom: 80px;
+    font-size: 32px;
     line-height: 1.1;
   }
 
   .hero p {
-    left: 24px;
-    right: 24px;
-    bottom: 58px;
-    font-size: 15px;
+    left: 20px;
+    right: 20px;
+    bottom: 52px;
+    font-size: 13px;
   }
 
-  /* SECTIONS — reduced padding only */
+  /* SECTIONS — scaled down */
 
   .about,
   .gallery,
@@ -493,15 +493,15 @@ h2::after {
   .work,
   .films,
   .contact {
-    padding: 70px 20px;
+    padding: 60px 18px;
     box-sizing: border-box;
   }
 
   /* HEADINGS */
 
   h2 {
-    font-size: 36px;
-    margin-bottom: 36px;
+    font-size: 28px;
+    margin-bottom: 28px;
   }
 
   /* ABOUT — column only because 350px image + text
@@ -518,30 +518,30 @@ h2::after {
   }
 
   .about-desc {
-    font-size: 15px;
+    font-size: 13px;
     max-width: 100%;
   }
 
-  /* Stats — same flex row, scaled */
+  /* Stats — compact flex row */
 
   .about-stats {
-    gap: 10px;
-    margin-top: 30px;
-    margin-bottom: 28px;
+    gap: 8px;
+    margin-top: 24px;
+    margin-bottom: 20px;
   }
 
   .stat {
     min-width: 0;
     flex: 1;
-    padding: 18px 10px;
+    padding: 14px 8px;
   }
 
   .stat h3 {
-    font-size: 26px;
+    font-size: 22px;
   }
 
   .stat p {
-    font-size: 11px;
+    font-size: 9px;
   }
 
   /* Buttons — same side-by-side row */
@@ -556,10 +556,10 @@ h2::after {
     font-size: 14px;
   }
 
-  /* About portrait — scaled width, same position */
+  /* About portrait */
 
   .image-card {
-    width: 200px;
+    width: 160px;
   }
 
   .image-card img {
@@ -567,75 +567,75 @@ h2::after {
     height: auto;
   }
 
-  /* GALLERY — same horizontal scroll, slightly smaller cards */
+  /* GALLERY — horizontal scroll, compact cards */
 
   .gallery-scroll {
-    gap: 14px;
+    gap: 12px;
   }
 
   .gallery-scroll img {
-    width: 190px;
-    height: 270px;
+    width: 160px;
+    height: 230px;
   }
 
-  /* SHOWREEL — same 3-col grid, taller height for visibility */
+  /* SHOWREEL — 3-col grid, compact */
 
   .video-grid {
-    gap: 12px;
+    gap: 10px;
   }
 
   .video-grid img {
-    height: 220px;
+    height: 140px;
     object-fit: cover;
   }
 
-  /* WORK — same flex row, tighter padding and font */
+  /* WORK — flex row, compact */
 
   .work-list {
-    gap: 12px;
+    gap: 10px;
   }
 
   .work-item {
-    padding: 20px 16px;
+    padding: 16px 12px;
   }
 
   .work-item h3 {
-    font-size: 17px;
-    margin-bottom: 10px;
+    font-size: 14px;
+    margin-bottom: 8px;
     line-height: 1.2;
   }
 
   .work-item p {
-    font-size: 12px;
-    line-height: 1.5;
+    font-size: 10px;
+    line-height: 1.4;
   }
 
   /* FILMS */
 
   .film-list li {
-    font-size: 16px;
-    margin-bottom: 14px;
+    font-size: 14px;
+    margin-bottom: 12px;
   }
 
   .films p {
-    font-size: 16px;
-    margin-top: 24px;
+    font-size: 14px;
+    margin-top: 20px;
   }
 
   /* CONTACT */
 
   .contact-item {
-    font-size: 16px;
-    gap: 14px;
+    font-size: 14px;
+    gap: 12px;
   }
 
   .contact-item i {
-    font-size: 18px;
+    font-size: 16px;
   }
 
   .availability {
-    font-size: 16px;
-    margin-top: 32px;
+    font-size: 14px;
+    margin-top: 24px;
   }
 
   /* POPUP */
