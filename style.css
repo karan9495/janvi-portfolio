@@ -451,23 +451,6 @@ h2::after {
     overflow-x: hidden;
   }
 
-  /* ABOUT — Column layout only on small screens where 350px
-     image + text side-by-side is physically impossible */
-
-  .about-wrapper {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .about-content {
-    width: 100%;
-  }
-
-  .about-visual {
-    width: 100%;
-    justify-content: flex-start;
-  }
-
   /* POPUP adjustments for small screens */
 
   .popup-img {
