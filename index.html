@@ -1,253 +1,842 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Janvi R. Singh</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Janvi R. Singh | Actress, Model &amp; Kathak Dancer</title>
+  <meta name="description" content="Official portfolio of Janvi R. Singh — Actress, Model, and Kathak Dancer featuring films, festival recognition, showreel, photography gallery, and booking contact.">
+  <meta name="keywords" content="Janvi R. Singh, Actress, Model, Kathak Dancer, Portfolio, Mandi House Ka Mental, Indian Actress, Filmography">
+  <meta name="author" content="Janvi R. Singh">
+  <meta name="theme-color" content="#070707">
+  <link rel="canonical" href="https://janvirsingh.com/">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Janvi R. Singh | Actress, Model &amp; Kathak Dancer">
+  <meta property="og:description" content="Actress, Model, and Kathak Dancer with 50+ stage performances across films, short films, festival films, and ad films.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://janvirsingh.com/">
+  <meta property="og:site_name" content="Janvi R. Singh">
+  <meta property="og:image" content="https://janvirsingh.com/images/hero.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Janvi R. Singh | Actress, Model &amp; Kathak Dancer">
+  <meta name="twitter:description" content="Official portfolio featuring photography, showreel, filmography, and contact details.">
+  <meta name="twitter:image" content="https://janvirsingh.com/images/hero.jpg">
+
+  <!-- Favicon (inline SVG monogram, zero extra requests) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23070707'/%3E%3Crect x='4' y='4' width='56' height='56' rx='7' fill='none' stroke='%23c9a96e' stroke-opacity='0.6' stroke-width='1.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23c9a96e'%3EJ%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Cormorant Garamond (Luxury Serif) + Poppins (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Enable JS-enhanced reveal styles only when JS executes -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Janvi R. Singh",
+    "url": "https://janvirsingh.com/",
+    "image": "https://janvirsingh.com/images/hero.jpg",
+    "jobTitle": ["Actress", "Model", "Kathak Dancer"],
+    "email": "mailto:janvisingh222@gmail.com",
+    "sameAs": [
+      "https://instagram.com/janvi__20"
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-  <div class="logo">Janvi</div>
+  <!-- Subtle cinematic film grain overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
 
-  <ul class="nav-links">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#gallery">Gallery</a></li>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#videos">Videos</a></li>
-    <li><a href="#films">Films</a></li>
-  </ul>
-</nav>
+  <!-- NAVBAR -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="logo" aria-label="Janvi R. Singh Home">
+        <span class="logo-mark" aria-hidden="true">J</span>
+        <span class="logo-text">Janvi <span class="logo-accent">R. Singh</span></span>
+      </a>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <img src="images/hero.jpg" />
-  <h1>Janvi R. Singh</h1>
-  <p>Actress | Model | Kathak Dancer</p>
-</section>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
 
-<section class="about premium-about fade-in" id="about">
-  <div class="about-wrapper">
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#videos" class="nav-link">Showreel</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#films" class="nav-link">Filmography</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+  </header>
 
-    <!-- LEFT CONTENT -->
-    <div class="about-content">
-      <h2>About</h2>
+  <main id="main-content">
 
-      <p class="about-desc">
-        Janvi R. Singh is a professional <strong>Actress, Model, and Kathak Dancer</strong>.
-        She has worked in films, short films, festival films, and ad films,
-        bringing elegance and strong screen presence to every performance.
-      </p>
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-glow" aria-hidden="true"></div>
 
-      <p class="about-desc">
-        With over <strong>50+ stage performances</strong>, she blends classical artistry
-        with modern storytelling across multiple platforms.
-      </p>
+      <div class="hero-inner container">
+        <div class="hero-content">
+          <p class="hero-eyebrow hero-animate" style="--delay: 0.1s">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Official Portfolio
+          </p>
 
-      <!-- STATS -->
-      <div class="about-stats">
-        <div class="stat">
-          <h3>50+</h3>
-          <p>Performances</p>
+          <h1 class="hero-title hero-animate" style="--delay: 0.25s">
+            Janvi R. <span class="hero-title-accent">Singh</span>
+          </h1>
+
+          <p class="hero-role hero-animate" style="--delay: 0.4s">
+            Actress <span class="role-sep" aria-hidden="true">•</span> Model <span class="role-sep" aria-hidden="true">•</span> Kathak Dancer
+          </p>
+
+          <p class="hero-tagline hero-animate" style="--delay: 0.55s">
+            Blending classical artistry with modern storytelling across films, festival cinema, advertising, and stage.
+          </p>
+
+          <div class="hero-actions hero-animate" style="--delay: 0.7s">
+            <a href="#videos" class="btn btn-gold">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/>
+              </svg>
+              <span>Watch Showreel</span>
+            </a>
+            <a href="#gallery" class="btn btn-outline">Explore Gallery</a>
+          </div>
         </div>
 
-        <div class="stat">
-          <h3>10+</h3>
-          <p>Projects</p>
-        </div>
-
-        <div class="stat">
-          <h3>3</h3>
-          <p>Industries</p>
+        <div class="hero-visual hero-animate-media" style="--delay: 0.2s">
+          <div class="hero-frame">
+            <div class="hero-frame-border" aria-hidden="true"></div>
+            <div class="hero-image-wrap">
+              <img
+                src="images/hero.jpg"
+                alt="Editorial portrait of Janvi R. Singh wearing a crisp white shirt beside natural window light"
+                width="1066"
+                height="1599"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              >
+              <div class="hero-image-vignette" aria-hidden="true"></div>
+            </div>
+          </div>
         </div>
       </div>
 
-      <!-- BUTTON -->
-      <div class="about-buttons">
-        <a href="#contact" class="btn-primary">
-          Contact
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-label">Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container about-wrapper">
+
+        <div class="about-content fade-in">
+          <p class="section-eyebrow">01 — Biography</p>
+          <h2 id="about-heading">About <span class="heading-italic">the Artist</span></h2>
+
+          <p class="about-lead">
+            Janvi R. Singh is a professional <strong>Actress, Model, and Kathak Dancer</strong>.
+            She has worked in films, short films, festival films, and ad films,
+            bringing elegance and strong screen presence to every performance.
+          </p>
+
+          <p class="about-desc">
+            With over <strong>50+ stage performances</strong>, she blends classical artistry
+            with modern storytelling across multiple platforms.
+          </p>
+
+          <div class="about-stats" role="list" aria-label="Career highlights">
+            <div class="stat" role="listitem">
+              <strong class="stat-value">50+</strong>
+              <span class="stat-label">Performances</span>
+            </div>
+            <div class="stat" role="listitem">
+              <strong class="stat-value">10+</strong>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat" role="listitem">
+              <strong class="stat-value">3</strong>
+              <span class="stat-label">Industries</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-gold">Get in Touch</a>
+            <a href="#films" class="btn btn-text">
+              View Filmography
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-visual fade-in">
+          <div class="portrait-card">
+            <div class="portrait-frame-accent" aria-hidden="true"></div>
+            <div class="portrait-image-wrap">
+              <img
+                src="images/nimg3.jpg"
+                alt="Monochrome portrait of Janvi R. Singh"
+                width="686"
+                height="1010"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <p class="portrait-caption">Janvi R. Singh</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header gallery-header fade-in">
+          <div>
+            <p class="section-eyebrow">02 — Portfolio</p>
+            <h2 id="gallery-heading">Photography <span class="heading-italic">Gallery</span></h2>
+          </div>
+
+          <div class="gallery-controls" aria-label="Gallery navigation">
+            <span class="gallery-counter" id="gallery-counter" aria-live="polite">01 / 24</span>
+            <div class="gallery-btn-group">
+              <button type="button" class="circle-btn" id="gallery-prev" aria-label="Previous gallery photos">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6"/>
+                </svg>
+              </button>
+              <button type="button" class="circle-btn" id="gallery-next" aria-label="Next gallery photos">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-stage fade-in">
+          <div class="gallery-scroll" id="gallery-track" tabindex="0" role="region" aria-label="Scrollable photography gallery">
+            <!-- 01: Strongest editorial portrait echoing the black & champagne-gold palette -->
+            <figure class="gallery-item" data-index="0">
+              <img src="images/gimg14.jpeg" alt="Cinematic portrait of Janvi R. Singh in a navy and gold beaded outfit beside soft window light" width="1066" height="1599" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 02: Iconic traditional ivory & gold saree against heritage pillars -->
+            <figure class="gallery-item" data-index="1">
+              <img class="gallery-img--pos-28" src="images/new_arrivals/new_03.jpg" alt="Janvi R. Singh in an ivory and gold kasavu saree with traditional gold jewelry beside carved temple pillars" width="738" height="1600" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 03: Fine-art monochrome close-up -->
+            <figure class="gallery-item" data-index="2">
+              <img class="gallery-img--pos-45" src="images/gimg11.jpeg" alt="Black and white fine-art close-up portrait of Janvi R. Singh with pearl drop earrings" width="1066" height="1599" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 04: Crisp white shirt editorial against deep navy backdrop -->
+            <figure class="gallery-item" data-index="3">
+              <img src="images/gimg10.jpeg" alt="Editorial portrait of Janvi R. Singh in a crisp white shirt against a deep navy backdrop" width="853" height="1280" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 05: Vibrant traditional black & gold lehenga -->
+            <figure class="gallery-item" data-index="4">
+              <img src="images/gimg.jpeg" alt="Janvi R. Singh in black and gold embroidered lehenga with maang tikka and bangles against a yellow backdrop" width="835" height="1482" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 06: Sharp color window close-up (separated from B&W twin gimg13) -->
+            <figure class="gallery-item" data-index="5">
+              <img src="images/imgcard.jpg" alt="Close-up studio portrait of Janvi R. Singh in a dark denim shirt" width="853" height="1280" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 07: Contemporary soft portrait in deep plum top -->
+            <figure class="gallery-item" data-index="6">
+              <img src="images/new_arrivals/new_09.jpg" alt="Natural indoor portrait of Janvi R. Singh wearing a sleeveless deep burgundy top" width="1144" height="1375" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 08: Moody monochrome seated fashion portrait -->
+            <figure class="gallery-item" data-index="7">
+              <img class="gallery-img--pos-18" src="images/gimg12.jpeg" alt="Black and white seated fashion portrait of Janvi R. Singh in a patterned cropped shirt and white shorts" width="1066" height="1599" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 09: Graceful handloom cream & maroon saree -->
+            <figure class="gallery-item" data-index="8">
+              <img src="images/new_arrivals/new_06.jpg" alt="Janvi R. Singh smiling in a cream and maroon paisley handloom saree with a black blouse" width="1068" height="1068" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 10: Evening black sequin glamour -->
+            <figure class="gallery-item" data-index="9">
+              <img src="images/gimg6.jpeg" alt="Glamorous portrait of Janvi R. Singh in a black sequin jacket against a white brick wall" width="1080" height="1244" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 11: Candid golden-hour script reading portrait -->
+            <figure class="gallery-item" data-index="10">
+              <img class="gallery-img--pos-25" src="images/new_arrivals/new_02.jpg" alt="Candid sunlit side-profile of Janvi R. Singh in a textured plum shirt reading a script under a bamboo cabana" width="825" height="1280" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 12: Lavender traditional suit (1st of lavender sofa trio) -->
+            <figure class="gallery-item" data-index="11">
+              <img src="images/gimg7.jpeg" alt="Janvi R. Singh smiling on a red velvet sofa in a lavender suit and sheer dupatta" width="852" height="1280" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 13: Refreshing turquoise poolside lifestyle portrait -->
+            <figure class="gallery-item" data-index="12">
+              <img class="gallery-img--center" src="images/new_arrivals/new_01.jpg" alt="Poolside lifestyle portrait of Janvi R. Singh looking into the camera beside turquoise water" width="1280" height="719" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 14: Festive pink lehenga & gold veil -->
+            <figure class="gallery-item" data-index="13">
+              <img src="images/gimg8.jpeg" alt="Janvi R. Singh in a pink lehenga, gold embroidered veil, and traditional jewelry in a dressing room" width="959" height="1280" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 15: High-key B&W editorial close-up (twin shoot to imgcard) -->
+            <figure class="gallery-item" data-index="14">
+              <img src="images/gimg13.jpeg" alt="Black and white high-key close-up of Janvi R. Singh in a dark denim shirt" width="1066" height="1599" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 16: Clean white halter over-the-shoulder studio profile -->
+            <figure class="gallery-item" data-index="15">
+              <img src="images/gimg4.jpeg" alt="Over-the-shoulder studio portrait of Janvi R. Singh in a white halter top with white chain earrings" width="1170" height="1170" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 17: Ethnic black & pink embroidered kurti against rustic wall -->
+            <figure class="gallery-item" data-index="16">
+              <img class="gallery-img--pos-12" src="images/new_arrivals/new_04.jpg" alt="Janvi R. Singh wearing a black kurti with pink floral embroidery and jhumka earrings beside a rustic wall" width="515" height="1280" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 18: Smart-casual floral blazer studio look -->
+            <figure class="gallery-item" data-index="17">
+              <img src="images/gimg9.jpeg" alt="Clean studio portrait of Janvi R. Singh smiling in a colorful floral print blazer" width="1130" height="1130" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 19: Warm intimate terracotta close-up -->
+            <figure class="gallery-item" data-index="18">
+              <img class="gallery-img--center" src="images/gimg2.jpeg" alt="Intimate warm-toned close-up of Janvi R. Singh resting on a terracotta cushion" width="718" height="718" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 20: Full-length lavender suit seated pose (8 slots after gimg7) -->
+            <figure class="gallery-item" data-index="19">
+              <img class="gallery-img--pos-16" src="images/new_arrivals/new_08.jpg" alt="Full-length seated portrait of Janvi R. Singh in a lavender suit and platform heels on a red velvet sofa" width="1066" height="1600" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 21: Bright white halter smiling headshot (5 slots after gimg4) -->
+            <figure class="gallery-item" data-index="20">
+              <img src="images/gimg5.jpeg" alt="Smiling front studio portrait of Janvi R. Singh in a white zipped halter top" width="1122" height="1122" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 22: Commercial floral blazer close-up (4 slots after gimg9) -->
+            <figure class="gallery-item" data-index="21">
+              <img class="gallery-img--pos-8" src="images/new_arrivals/new_05.jpg" alt="Close-up commercial portrait of Janvi R. Singh in a floral print blazer with peach drop earrings" width="540" height="1200" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 23: Stylized retro flare portrait -->
+            <figure class="gallery-item" data-index="22">
+              <img src="images/gimg3.jpeg" alt="Stylized warm-flare portrait of Janvi R. Singh with colorful tassel hoop earrings" width="1014" height="1014" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+            <!-- 24: Included from new_arrivals (note: identical image file to gimg7.jpeg, placed 12 slots apart) -->
+            <figure class="gallery-item" data-index="23">
+              <img src="images/new_arrivals/new_07.jpg" alt="Portrait of Janvi R. Singh smiling in a lavender suit and sheer dupatta on a red sofa" width="852" height="1280" loading="lazy" decoding="async">
+              <figcaption class="gallery-item-overlay"><span>View</span></figcaption>
+            </figure>
+          </div>
+
+          <div
+            class="gallery-progress-track"
+            id="gallery-progress-track"
+            role="progressbar"
+            aria-label="Gallery scroll progress"
+            aria-valuemin="1"
+            aria-valuemax="24"
+            aria-valuenow="1"
+          >
+            <div class="gallery-progress-bar" id="gallery-progress"></div>
+          </div>
+          <p class="gallery-hint">Click any photograph to open full view &middot; Swipe or use arrow controls</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWREEL -->
+    <section class="section videos" id="videos" aria-labelledby="showreel-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-eyebrow">03 — On Screen</p>
+          <h2 id="showreel-heading">Showreel <span class="heading-italic">&amp; Clips</span></h2>
+          <p class="section-subtitle">Selected trailers, acting clips, and digital ad films hosted on YouTube.</p>
+        </div>
+
+        <div class="showreel-grid fade-in">
+          <!-- Featured Poster Video -->
+          <a
+            href="https://youtu.be/aM1k4_D_UFk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="video-card video-card--featured"
+            aria-label="Watch Mandi House Ka Mental Official Trailer on YouTube"
+          >
+            <div class="video-media video-media--poster">
+              <img
+                src="images/mandihouse.jpeg"
+                alt="Official poster of Mandi House Ka Mental featuring Brijendra Kala, Maahi Singh, and Manoj Joshi with festival laurels"
+                width="1158"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="video-scrim" aria-hidden="true"></div>
+              <span class="play-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/>
+                </svg>
+              </span>
+              <span class="video-badge">Official Trailer &middot; 2025</span>
+            </div>
+            <div class="video-meta">
+              <div class="video-meta-text">
+                <h3>Mandi House Ka Mental</h3>
+                <p>Festival Film Trailer &middot; A Film by Maahi Singh</p>
+              </div>
+              <span class="video-external" aria-hidden="true">
+                Watch on YouTube
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M7 17L17 7M9 7h8v8"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Stacked Landscape Videos -->
+          <div class="showreel-side">
+            <a
+              href="https://youtu.be/pfei0lR2ljE"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="video-card video-card--landscape"
+              aria-label="Watch 16 September 2024 acting clip on YouTube"
+            >
+              <div class="video-media video-media--16x9">
+                <img
+                  src="https://img.youtube.com/vi/pfei0lR2ljE/maxresdefault.jpg"
+                  data-fallback="https://img.youtube.com/vi/pfei0lR2ljE/hqdefault.jpg"
+                  alt="Janvi R. Singh performing in a dialogue scene — 16 September 2024 clip"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <div class="video-scrim" aria-hidden="true"></div>
+                <span class="play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/>
+                  </svg>
+                </span>
+                <span class="video-badge">Featured Clip</span>
+              </div>
+              <div class="video-meta">
+                <div class="video-meta-text">
+                  <h3>16 September 2024</h3>
+                  <p>Acting Clip &middot; YouTube</p>
+                </div>
+                <span class="video-external" aria-hidden="true">
+                  Watch
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <a
+              href="https://youtu.be/F9wbBGpHvFs"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="video-card video-card--landscape"
+              aria-label="Watch EcoSoul Digital Ad Film on YouTube"
+            >
+              <div class="video-media video-media--16x9 video-media--rotate-fix">
+                <img
+                  src="https://img.youtube.com/vi/F9wbBGpHvFs/maxresdefault.jpg"
+                  data-fallback="https://img.youtube.com/vi/F9wbBGpHvFs/hqdefault.jpg"
+                  alt="Scene from the EcoSoul digital ad film featuring Janvi R. Singh"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <div class="video-scrim" aria-hidden="true"></div>
+                <span class="play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/>
+                  </svg>
+                </span>
+                <span class="video-badge">Ad Film</span>
+              </div>
+              <div class="video-meta">
+                <div class="video-meta-text">
+                  <h3>EcoSoul — Digital Ad Film</h3>
+                  <p>Commercial &middot; YouTube</p>
+                </div>
+                <span class="video-external" aria-hidden="true">
+                  Watch
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-eyebrow">04 — Craft</p>
+          <h2 id="work-heading">Work <span class="heading-italic">&amp; Disciplines</span></h2>
+        </div>
+
+        <div class="work-list fade-in">
+          <article class="work-item">
+            <div class="work-item-top">
+              <span class="work-num" aria-hidden="true">I</span>
+              <svg class="work-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M2 8h20M7 4v4M17 4v4M10 12.5l4.5 2.5-4.5 2.5v-5z"/>
+              </svg>
+            </div>
+            <h3>Film Project</h3>
+            <p>Worked in independent short films and theatre productions.</p>
+          </article>
+
+          <article class="work-item">
+            <div class="work-item-top">
+              <span class="work-num" aria-hidden="true">II</span>
+              <svg class="work-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <h3>Modeling</h3>
+            <p>Featured in fashion shoots, brand promotions, and campaigns.</p>
+          </article>
+
+          <article class="work-item">
+            <div class="work-item-top">
+              <span class="work-num" aria-hidden="true">III</span>
+              <svg class="work-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/>
+              </svg>
+            </div>
+            <h3>Kathak Performances</h3>
+            <p>Performed in 50+ stage shows showcasing classical dance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILMOGRAPHY & RECOGNITION -->
+    <section class="section films" id="films" aria-labelledby="films-heading">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="section-eyebrow">05 — Credits</p>
+          <h2 id="films-heading">Filmography <span class="heading-italic">&amp; Recognition</span></h2>
+        </div>
+
+        <!-- Upcoming Project Spotlight (no invented details) -->
+        <article class="upcoming-project fade-in" aria-labelledby="upcoming-project-title">
+          <div class="upcoming-project-body">
+            <span class="upcoming-badge">
+              <span class="upcoming-dot" aria-hidden="true"></span>
+              Upcoming Project
+            </span>
+            <h3 class="upcoming-title" id="upcoming-project-title">Honeymoon in Goa</h3>
+          </div>
+          <div class="upcoming-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.15">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M2 8h20M7 4v4M17 4v4M10 12.25l4.5 2.5-4.5 2.5v-5z"/>
+            </svg>
+          </div>
+        </article>
+
+        <ol class="film-credits fade-in">
+          <li class="credit-row">
+            <span class="credit-index">01</span>
+            <div class="credit-main">
+              <h3 class="credit-title">Mandi House Ka Mental</h3>
+              <p class="credit-note">Festival Film</p>
+            </div>
+            <span class="credit-year">2025</span>
+          </li>
+
+          <li class="credit-row">
+            <span class="credit-index">02</span>
+            <div class="credit-main">
+              <h3 class="credit-title">Mere Biwi ki Shadi</h3>
+              <p class="credit-note">Vertical Series &middot; Tuki Tuki App</p>
+            </div>
+            <span class="credit-year">Series</span>
+          </li>
+
+          <li class="credit-row">
+            <span class="credit-index">03</span>
+            <div class="credit-main">
+              <h3 class="credit-title">Anterman</h3>
+              <p class="credit-note">Short Film</p>
+            </div>
+            <span class="credit-year">Short</span>
+          </li>
+
+          <li class="credit-row">
+            <span class="credit-index">04</span>
+            <div class="credit-main">
+              <h3 class="credit-title">Chorbazaari</h3>
+              <p class="credit-note">Film Credit</p>
+            </div>
+            <span class="credit-year">Film</span>
+          </li>
+
+          <li class="credit-row">
+            <span class="credit-index">05</span>
+            <div class="credit-main">
+              <h3 class="credit-title">Flame – An Untold Love Story</h3>
+              <p class="credit-note">Feature Film</p>
+            </div>
+            <span class="credit-year">2014</span>
+          </li>
+
+          <li class="credit-row">
+            <span class="credit-index">06</span>
+            <div class="credit-main">
+              <h3 class="credit-title">TARA – The Journey of Love and Passion</h3>
+              <p class="credit-note">Feature Film</p>
+            </div>
+            <span class="credit-year">2013</span>
+          </li>
+
+          <li class="credit-row">
+            <span class="credit-index">07</span>
+            <div class="credit-main">
+              <h3 class="credit-title">Zindagi 50-50</h3>
+              <p class="credit-note">Feature Film</p>
+            </div>
+            <span class="credit-year">2013</span>
+          </li>
+        </ol>
+
+        <!-- Festival Recognition strictly from existing poster asset: images/mandihouse.jpeg -->
+        <div class="recognition-block fade-in" aria-labelledby="recognition-heading">
+          <div class="recognition-header">
+            <span class="recognition-kicker">Featured Film Recognition &middot; From Official Poster</span>
+            <h3 id="recognition-heading">Mandi House Ka Mental</h3>
+            <p class="recognition-headline">&ldquo;15 Awards Globally&hellip; and still counting&rdquo;</p>
+          </div>
+
+          <ul class="laurel-grid">
+            <li class="laurel-card">
+              <span class="laurel-year">2025</span>
+              <strong class="laurel-festival">16th International Film Festival, Jaipur (JIFF)</strong>
+              <span class="laurel-detail">Top 3rd Feature Fiction Film</span>
+            </li>
+            <li class="laurel-card">
+              <span class="laurel-year">2025</span>
+              <strong class="laurel-festival">Jagran Film Festival</strong>
+              <span class="laurel-detail">Closing Film</span>
+            </li>
+            <li class="laurel-card">
+              <span class="laurel-year">2025</span>
+              <strong class="laurel-festival">Ayodhya International Film Festival</strong>
+              <span class="laurel-detail">2nd Best Debut Director</span>
+            </li>
+            <li class="laurel-card">
+              <span class="laurel-year">2025</span>
+              <strong class="laurel-festival">Ayodhya International Film Festival</strong>
+              <span class="laurel-detail">Best Supporting Actor (Brijendra Kala)</span>
+            </li>
+            <li class="laurel-card">
+              <span class="laurel-year">2025</span>
+              <strong class="laurel-festival">India International Film Festival of Boston</strong>
+              <span class="laurel-detail">Nomination &middot; Best First Filmmaker</span>
+            </li>
+            <li class="laurel-card">
+              <span class="laurel-year">2026</span>
+              <strong class="laurel-festival">Portugal Indie Film Festival</strong>
+              <span class="laurel-detail">Best First Time Film Maker</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card fade-in">
+          <div class="contact-top">
+            <p class="section-eyebrow">06 — Inquiries</p>
+            <h2 id="contact-heading">Let&rsquo;s <span class="heading-italic">Collaborate</span></h2>
+            <p class="contact-intro">
+              For casting inquiries, brand collaborations, ad films, and stage appearances, please reach out directly.
+            </p>
+          </div>
+
+          <div class="contact-channels">
+            <div class="contact-channel">
+              <a href="mailto:janvisingh222@gmail.com" class="contact-link">
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="M22 6l-10 7L2 6"/>
+                  </svg>
+                </span>
+                <span class="contact-link-meta">
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">janvisingh222@gmail.com</span>
+                </span>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copy-email-btn"
+                data-email="janvisingh222@gmail.com"
+                aria-label="Copy email address"
+              >
+                <span id="copy-email-label">Copy</span>
+              </button>
+            </div>
+
+            <div class="contact-channel">
+              <a
+                href="https://instagram.com/janvi__20"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <span class="contact-link-meta">
+                  <span class="contact-label">Instagram</span>
+                  <span class="contact-value">@janvi__20</span>
+                </span>
+                <svg class="contact-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="availability-bar">
+            <span class="availability-label">Available for</span>
+            <ul class="availability-tags">
+              <li>Films</li>
+              <li>Web Series</li>
+              <li>Ad Films</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">Janvi <span>R. Singh</span></a>
+        <p class="footer-role">Actress &middot; Model &middot; Kathak Dancer</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#videos">Showreel</a>
+        <a href="#work">Work</a>
+        <a href="#films">Filmography</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Janvi R. Singh. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          Back to Top
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M12 19V5M6 11l6-6 6 6"/>
+          </svg>
         </a>
       </div>
+    </div>
+  </footer>
 
+  <!-- LIGHTBOX POPUP -->
+  <div
+    class="popup"
+    id="popup"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-label="Image lightbox viewer"
+  >
+    <div class="popup-topbar">
+      <span class="popup-counter" id="popup-counter" aria-live="polite">1 / 24</span>
+      <button type="button" class="popup-close" id="popup-close" aria-label="Close lightbox">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
     </div>
 
-    <!-- RIGHT IMAGE -->
-    <div class="about-visual">
-      <div class="image-card">
-        <img src="images/nimg3.jpg" alt="Janvi">
-      </div>
+    <button type="button" class="popup-nav popup-prev" id="popup-prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+
+    <div class="popup-stage" id="popup-stage">
+      <img class="popup-img" id="popup-img" src="" alt="">
+      <p class="popup-caption" id="popup-caption"></p>
     </div>
 
-  </div>
-</section>
-
-<!-- GALLERY -->
-<section class="gallery fade-in" id="gallery">
-  <h2>Gallery</h2>
-
-  <div class="gallery-scroll">
-    <img src="images/imgcard.jpg">
-    <img src="images/gimg.jpeg">
-    <img src="images/gimg2.jpeg">
-    <img src="images/gimg3.jpeg">
-    <img src="images/gimg4.jpeg">
-    <img src="images/gimg5.jpeg">
-    <img src="images/gimg6.jpeg">
-    <img src="images/gimg7.jpeg">
-    <img src="images/gimg8.jpeg">
-    <img src="images/gimg9.jpeg">
-    <img src="images/gimg10.jpeg">
-    <img src="images/gimg11.jpeg">
-    <img src="images/gimg12.jpeg">
-    <img src="images/gimg13.jpeg">
-    <img src="images/gimg14.jpeg">
-  </div>
-</section>
-
-<section class="videos fade-in" id="videos">
-  <h2>Showreel</h2>
-
-  <div class="video-grid">
-
-  <a href="https://youtu.be/aM1k4_D_UFk" target="_blank">
-  <img src="images/mandihouse.jpeg" alt="Mandi House Ka Mental Poster">
- </a>
-
-  <a href="https://youtu.be/pfei0lR2ljE" target="_blank">
-    <img src="https://img.youtube.com/vi/pfei0lR2ljE/0.jpg">
-  </a>
-
-  <a href="https://youtu.be/F9wbBGpHvFs" target="_blank">
-    <img src="https://img.youtube.com/vi/F9wbBGpHvFs/0.jpg">
-  </a>
-
-</div>
-</section>
-
-<!-- WORK -->
-<section class="work fade-in" id="work">
-  <h2>Work</h2>
-
-  <div class="work-list">
-    <div class="work-item">
-      <h3>Film Project</h3>
-      <p>Worked in independent short films and theatre productions.</p>
-    </div>
-
-    <div class="work-item">
-      <h3>Modeling</h3>
-      <p>Featured in fashion shoots, brand promotions, and campaigns.</p>
-    </div>
-
-    <div class="work-item">
-      <h3>Kathak Performances</h3>
-      <p>Performed in 50+ stage shows showcasing classical dance.</p>
-    </div>
-  </div>
-</section>
-
-<section class="films fade-in" id="films">
-  <h2>Filmography</h2>
-
-  <ul class="film-list">
-    <li>Zindagi 50-50 (2013)</li>
-    <li>TARA – The Journey of Love and Passion (2013)</li>
-    <li>Flame – An Untold Love Story (2014)</li>
-    <li>Chorbazaari</li>
-    <li>Anterman (Short Film)</li>
-    <li>Mandi House Ka Mental (Festival Film 2025)</li>
-    <li>Mere Biwi ki Shadi (Vertical series) on tuki tuki app </li>
-  </ul>
-
-
-</section>
-
-<!-- CONTACT -->
-<section class="contact fade-in" id="contact">
-  <h2>Contact</h2>
-
-  <div class="contact-info">
-
-    <a href="mailto:janvisingh222@gmail.com" class="contact-item">
-      <i class="fa-solid fa-envelope"></i>
-      <span>janvisingh222@gmail.com</span>
-    </a>
-
-    <a href="https://instagram.com/janvi__20"
-       target="_blank"
-       class="contact-item">
-      <i class="fa-brands fa-instagram"></i>
-      <span>@janvi__20</span>
-    </a>
-
+    <button type="button" class="popup-nav popup-next" id="popup-next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
   </div>
 
-  <p class="availability">
-    <strong>Available for:</strong> Films, Web Series, Ad Films
-  </p>
-</section>
-
-<!-- ✅ POPUP (IMPORTANT: BEFORE SCRIPT) -->
-<div class="popup" id="popup">
-  <span class="close">&times;</span>
-  <img class="popup-img" id="popup-img">
-</div>
-
-<!-- ANIMATION SCRIPT -->
-<script>
-  const elements = document.querySelectorAll('.fade-in');
-
-  function showOnScroll() {
-    const triggerBottom = window.innerHeight * 0.85;
-
-    elements.forEach(el => {
-      const boxTop = el.getBoundingClientRect().top;
-
-      if (boxTop < triggerBottom) {
-        el.classList.add('show');
-      }
-    });
-  }
-
-  window.addEventListener('scroll', showOnScroll);
-  showOnScroll();
-</script>
-
-<!-- POPUP SCRIPT -->
-<script>
-  window.addEventListener("DOMContentLoaded", function () {
-
-    const images = document.querySelectorAll('.gallery-scroll img');
-    const popup = document.getElementById('popup');
-    const popupImg = document.getElementById('popup-img');
-    const closeBtn = document.querySelector('.close');
-
-    images.forEach(img => {
-      img.addEventListener('click', () => {
-        popup.style.display = 'flex';
-        popupImg.src = img.src;
-      });
-    });
-
-    closeBtn.addEventListener('click', () => {
-      popup.style.display = 'none';
-    });
-
-    popup.addEventListener('click', (e) => {
-      if (e.target !== popupImg) {
-        popup.style.display = 'none';
-      }
-    });
-
-  });
-</script>
-
+  <script src="script.js" defer></script>
 </body>
 </html>
